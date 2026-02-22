@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <div class="logo">SHOPLOGO</div>
+        <ul class="nav-links">
+            <li><a href="#"></a>Home</li>
+            <li><a href="#products"></a>Products</li>
+            <li><a href="#"></a>About</li>
+            <li><a href="#"></a>Contact</li>
+            <div>
+                🛒<span id="cart-count">0</span>
+            </div>
+        </ul>
+    </nav>
+
+    <!-- Hero section -->
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Products Collection</h1>
+            <p>Discover the best deals today</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products section -->
+     <section class="products" id="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/Camera.jpg" alt="Camera" style="width: 300px;">
+                <h3>Product one</h3>
+                <p class="price">$49</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Headphones.webp" alt="Camera" style="width: 300px;">
+                <h3>Product Two</h3>
+                <p class="price">$159</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Shampoo 2.jpg" alt="Camera" style="width: 300px;">
+                <h3>Product Three</h3>
+                <p class="price">$89</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Shampoo.webp" alt="Camera" style="width: 300px;">
+                <h3>Product Four</h3>
+                <p class="price">$99</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Camera.jpg" alt="Camera" style="width: 300px;">
+                <h3>Product Five</h3>
+                <p class="price">$49</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Camera.jpg" alt="Camera" style="width: 300px;">
+                <h3>Product Six</h3>
+                <p class="price">$49</p>
+                <button onclick="addToCart()">add to cart</button>
+            </div>
+        </div>
+        
+     </section>
+
+     <!-- Image modal -->
+      <div class="modal" id="imageModal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modaling">
+      </div>
+
+
+      <footer>
+        &copy; 2026 David's shopping website 
+        <br>
+        <br>
+        5 Prince Ade Odedina St, Victoria Island, Lagos 106104, Lagos, Nigeria
+        <br>
+        <br>
+        +234 0837 374 4948
+      </footer>
+
+      <script src="/scripts.js"></script>
+</body>
+</html>
